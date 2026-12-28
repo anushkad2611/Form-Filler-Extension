@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+ body{font:13px system-ui,sans-serif;width:440px;padding:12px;margin:0}
+ h3{margin:0 0 8px}
+ .row{display:flex;gap:6px;margin-bottom:6px}
+ .row input{flex:1;padding:5px;border:1px solid #ccc;border-radius:4px;min-width:0}
+ .row .k{flex:0.8}
+ button{padding:6px 10px;border:0;border-radius:4px;cursor:pointer;background:#673ab7;color:#fff}
+ button.x{background:#e53935;padding:5px 8px}
+ button.g{background:#eee;color:#333}
+ .bar{display:flex;gap:6px;margin-top:8px;align-items:center;flex-wrap:wrap}
+ small{color:#666;display:block;margin:6px 0}
+ #list{max-height:320px;overflow:auto}
+</style></head><body>
+<h3>Autofill Any Form</h3>
+<small>Left: field keywords (comma separated, e.g. <i>email, mail id</i>). Right: your answer. Checkboxes / multi-select: separate answers with <b>;</b>. <b>Order matters</b>: first match wins, so put specific rules (first name) above general ones (name).</small>
+<div id="list"></div>
+<div class="bar">
+ <button class="g" id="add">+ Add</button>
+ <button id="save">Save</button>
+ <button class="g" id="fill">Fill this page now</button>
+</div>
+<div class="bar"><label><input type="checkbox" id="auto"> Auto-fill on <b id="host">this site</b></label></div>
+<small id="msg"></small>
+<script src="popup.js"></script>
+</body></html>

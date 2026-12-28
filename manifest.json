@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Autofill Any Form",
+  "version": "2.0",
+  "description": "Save your answers once. Fill forms on any website with one click. You review and submit.",
+  "permissions": ["storage", "activeTab"],
+  "action": { "default_popup": "popup.html" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "all_frames": true,
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
