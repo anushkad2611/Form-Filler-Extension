@@ -31,7 +31,7 @@ A Chrome extension that fills job applications, company portals, sign-up pages a
    |---|---|
    | `first name, given name` | Anushka |
    | `email, e-mail, mail id` | you@example.com |
-   | `linkedin` | https://linkedin.com/in/... |
+   | `linkedin` | https..... |
 
 3. Click **Save**.
 4. Open any form and click **Fill this page now**, or tick **Auto-fill on this site** to fill automatically whenever you visit it.
