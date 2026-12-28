@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Mail Ticks",
+  "version": "2.0",
+  "description": "✓ sent, ✓✓ seen for Gmail. Install and it just works.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.workers.dev/*"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://mail.google.com/*"],
+    "js": ["config.js", "content.js"],
+    "run_at": "document_idle"
+  }]
+}
